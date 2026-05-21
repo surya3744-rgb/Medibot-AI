@@ -1,0 +1,12 @@
+MediBot AI
+
+1. Run `npm install`
+2. Run `npm run dev`
+
+Project structure:
+
+src/
+  components/
+  pages/
+  App.jsx
+  main.jsx
